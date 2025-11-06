@@ -535,7 +535,7 @@ impl PreparedStatement {
     }
 
     /// Access metadata about the bind variables of this statement as returned by the database
-    pub(crate) fn get_prepared_metadata(&self) -> &PreparedMetadata {
+    pub fn get_prepared_metadata(&self) -> &PreparedMetadata {
         &self.shared.metadata
     }
 

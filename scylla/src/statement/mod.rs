@@ -54,12 +54,12 @@ impl StatementConfig {
 #[derive(Debug, Clone, Copy, Error)]
 #[error("Invalid page size provided: {0}; valid values are [1, i32::MAX]")]
 /// Invalid page size was provided.
-pub(crate) struct InvalidPageSize(i32);
+pub struct InvalidPageSize(i32);
 
 /// Size of a single page when performing paged queries to the DB.
 /// Configurable on statements, used in `Session::{query,execute}_{iter,single_page}`.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
-pub(crate) struct PageSize(i32);
+pub struct PageSize(i32);
 
 impl PageSize {
     /// Creates a new positive page size. If a non-positive number is passed,

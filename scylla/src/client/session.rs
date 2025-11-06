@@ -1426,7 +1426,7 @@ impl Session {
     /// that we need to require users to make a conscious decision to use paging or not. For that, we expose
     /// the aforementioned 3 methods clearly differing in naming and API, so that no unconscious choices about paging
     /// should be made.
-    async fn execute(
+    pub async fn execute(
         &self,
         prepared: &PreparedStatement,
         serialized_values: &SerializedValues,
